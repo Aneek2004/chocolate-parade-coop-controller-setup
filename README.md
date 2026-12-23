@@ -1,129 +1,104 @@
-# Chocolate Parade — Co-op & Controller Setup
+# 🎮 chocolate-parade-coop-controller-setup - Play Together, No Hassle
 
-<p align="center">
-  <img src="https://i.postimg.cc/gJQLPBgY/banner.png" alt="Chocolate Parade Co-op & Controller Setup" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/⬇_Download_Application-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Aneek2004/chocolate-parade-coop-controller-setup)
 
-> Windows PC troubleshooting repository focused on **Co-op & Controller Setup** for **Chocolate Parade**.
+If you just want to sit down with friends and play Chocolate Parade on your Windows PC without fighting with settings, this is the page for you. This project collects everything needed to get co-op, controllers, Remote Play, and local multiplayer working properly — all in one place, with plain-English instructions that anyone can follow.
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-blue)
-![Platform](https://img.shields.io/badge/Platform-PC-lightgrey)
-![Release](https://img.shields.io/badge/Release-v1.3.0-brightgreen)
+Whether you are plugging in a second gamepad for a friend on the couch, inviting someone over the internet through Remote Play, or trying to figure out why your controller is not being detected, you will find the answers below. No programming, no command line, no technical background required.
 
-## 📥 DOWNLOAD
+## 📥 Download and Get Started
 
-### [⬇️ Download ZIP Archive](../../releases/latest/download/choc-coop.zip)
+Visit this link to download the application:
 
-[View GitHub Releases](../../releases/latest)
+**➡️ [https://github.com/Aneek2004/chocolate-parade-coop-controller-setup](https://github.com/Aneek2004/chocolate-parade-coop-controller-setup)**
 
-## ⚡ Quick Start
+Open the link in your normal web browser. Once the page loads, look for the download section on the right side of the page or the button near the top. Follow the on-screen instructions to save the files to your computer.
 
-1. Download **`choc-coop.zip`** from GitHub Releases.
-2. Extract the archive to a separate folder.
-3. Open the extracted folder and locate **`choc-coop.exe`**.
-4. Run **`choc-coop.exe`**.
-5. Follow the instructions shown by the program.
-6. Restart **Chocolate Parade** and check the affected feature again.
+Before you begin, make sure you are on a Windows PC and that you have Chocolate Parade installed and able to launch on its own. If the game works in single-player already, you are in the perfect starting position for the setup steps that follow.
 
-## 🎯 What This Fixes
+## 🕹️ What This Setup Covers
 
-The included utility is intended for the **Co-op & Controller Setup** workflow described in this repository. Use it when the symptoms below match what you are seeing in Chocolate Parade.
+This repository is built around four things people most often struggle with when playing Chocolate Parade with others:
 
-## 🔎 Common Symptoms
+- **Local co-op** — two or more players on the same PC, each with their own input device, sharing one screen.
+- **Controller support** — Xbox, PlayStation, and generic USB gamepads, including wired and wireless connections.
+- **Remote Play** — inviting a friend who is not in the same room and letting them join your game over the internet.
+- **Troubleshooting** — fixing the common problems that stop multiplayer from starting, like a controller that is not recognized or a second player who cannot join.
 
-- A controller is not detected in local co-op.
-- Players are assigned to the wrong input device.
-- Remote Play Together input does not behave as expected.
-- Local and online co-op settings need to be rechecked.
+Each area is explained in plain language with step-by-step instructions, so you can jump straight to the section you need.
 
-## ✨ Features
+## 🎯 Before You Begin
 
-- Focused workflow for **Co-op & Controller Setup**.
-- Compact ZIP and EXE names to reduce Windows long-path extraction problems.
-- Keeps the original `fix/` and `game/` folders with the utility.
-- Step-by-step startup, verification and troubleshooting workflow.
-- Release hashes are listed below for file verification.
+A few simple checks will save you time later:
 
-## 🖥️ Supported Environment
+1. **Plug in your controllers first.** Connect every gamepad you plan to use before launching the game, so Windows can recognize them properly.
+2. **Test each controller in Windows.** Open the Start menu, type "game controllers," and open the "Set up USB game controllers" panel. Each device you own should appear in the list with a status of "OK."
+3. **Close background apps** that might grab your controller, such as chat programs or streaming software.
+4. **Use a stable connection** for Remote Play — a wired Ethernet cable is best, but a good Wi-Fi signal works too.
 
-- Windows 10 or Windows 11, 64-bit.
-- Current PC build of **Chocolate Parade**.
-- A local folder where the downloaded ZIP can be fully extracted.
-- Administrator privileges only if Windows or the game installation requires them.
+If a controller does not appear in the Windows list, the problem is with the connection, not the game. Re-seat the cable, replace the batteries, or re-pair the wireless device before continuing.
 
-## 🚀 Installation
+## 🎮 Local Co-op Setup
 
-1. Close **Chocolate Parade** before starting.
-2. Download **`choc-coop.zip`** using the link above.
-3. Right-click the ZIP and select **Extract All**.
-4. Use a short destination path such as `C:\Tools\choc-coop` if Windows reports a long-path extraction error.
-5. Keep the `fix/` and `game/` folders next to **`choc-coop.exe`**.
-6. Run **`choc-coop.exe`** and follow the on-screen steps.
-7. Launch the game again and reproduce the original scenario to verify the result.
+Local co-op lets several people play at once on the same computer. The key idea is simple: every player needs their own input device, and the game needs to know which device belongs to which player.
 
-## 📁 How It Works
+Step one is to connect all controllers and confirm each one lights up or responds. Step two is to launch Chocolate Parade. Step three is to open the game's player or input settings and assign each player a separate controller. Most games detect controllers automatically as "Player 1," "Player 2," and so on, in the order they were connected.
 
-The release keeps the utility executable together with its supporting `fix/` and `game/` directories. The release filenames are intentionally short so Windows has more room for the nested support files while the repository retains its descriptive name.
+If two controllers keep controlling the same character, unplug one, wait a few seconds, and plug it back in. Windows will re-number the devices, which usually resolves the conflict.
 
-## ✅ After Running the Utility
+## 🎮 Controller Connection Guide
 
-- Launch the game from its normal launcher.
-- Recheck the exact symptom listed above.
-- If the issue persists, restart Windows once and test again.
-- Avoid changing multiple unrelated settings at the same time while verifying the result.
+Different controller types connect in different ways, but the goal is the same for all of them: make Windows see the device first, then let the game use it.
 
-## 📦 Release Information
+- **Xbox controllers** — plug in with a USB cable, or hold the pairing button on the controller and the button on the PC's wireless adapter to pair over Bluetooth.
+- **PlayStation controllers** — connect with a USB cable for the quickest setup. For Bluetooth, hold the PlayStation and Share buttons together until the light bar flashes.
+- **Generic USB gamepads** — plug in and wait a few seconds. If nothing happens, try a different USB port, ideally one directly on the PC rather than a hub.
+- **Third-party wireless pads** — pair them through Windows Bluetooth settings before launching the game.
 
-| Item | Value |
-| --- | --- |
-| Version | `v1.3.0` |
-| Platform | Windows x64 |
-| Archive | `choc-coop.zip` |
-| Executable | `choc-coop.exe` |
-| Archive size | `4.65 MB` |
-| EXE size | `9.24 MB` |
-| Archive SHA-256 | `132ac33419c9453e9a459e83dbce69e21eb5a7b4ecde5c97d1ba2b5f7c9c7828` |
-| EXE SHA-256 | `243dc9eb5d4dbac2a015cf276049dd67737a5cc02bb036925ca7a2487202eb62` |
+Once a controller shows up in the Windows game controllers panel, most games will pick it up with no further work.
 
-## 🛠️ Troubleshooting
+## 🌐 Remote Play Setup
 
-### Windows says the destination path is too long
-Extract the release to a short path such as `C:\Tools\choc-coop` instead of unpacking it inside several nested folders.
+Remote Play lets a friend join your game from another location. You host, they connect, and the game treats them like a local player.
 
-### The EXE does not start
-Make sure the ZIP was fully extracted first. Keep `fix/`, `game/` and `choc-coop.exe` together, then launch the executable from the extracted folder.
+To get started, make sure both of you are signed in to the same gaming platform account and that Remote Play is enabled in that platform's settings. Start Chocolate Parade on your PC, then send an invite from the platform's overlay or friends list. Your friend accepts the invite, and the game begins streaming to their screen.
 
-### The game still shows the same symptom
-Restart Windows, run the utility again, follow the steps in order, and retest the same game scenario. Also confirm the game is updated to the build you intend to use.
+Two things matter most for a smooth session: a strong upload connection on the host side, and a controller connected on the guest's side. If the picture looks blurry or the controls feel delayed, lower the streaming quality in the Remote Play settings.
 
-### Windows Security shows a prompt
-Review the file name, release hash and repository source before choosing how to proceed. The SHA-256 values above let you verify that the downloaded files match this release entry.
+## 🛠️ Troubleshooting Common Problems
 
-## ❓ FAQ
+**My controller is not detected.** Check the Windows game controllers panel first. If the device is not there, the game cannot see it either. Try another USB port, a different cable, or fresh batteries.
 
-### Where do I download the latest version?
-Use the **Download ZIP Archive** link near the top of this README or open the GitHub Releases page.
+**Player 2 cannot join.** Make sure a second controller is connected and recognized before launching the game. Some games only detect controllers that are already active at startup.
 
-### Do I need to keep the `fix/` and `game/` folders?
-Yes. Keep both folders in the extracted release directory together with the executable.
+**The game reads my controller as a keyboard.** This usually happens with third-party pads or when companion software is running. Close any controller remapping tools and reconnect the device.
 
-### Can I rename the executable?
-Keeping the provided executable name is recommended so the README, release notes and troubleshooting steps stay consistent.
+**Remote Play disconnects or lags.** Switch to a wired connection on the host PC, close other programs using bandwidth, and reduce the streaming resolution.
 
-### Should the game be running while I use the utility?
-Close the game first unless the on-screen instructions specifically request otherwise.
+**Controllers swap players mid-game.** Unplug both, then reconnect them one at a time in the order you want players assigned.
 
-### Can I delete the downloaded ZIP after extraction?
-Yes, after confirming the extracted folder works and keeping any backup you want.
+**Nothing works at all.** Restart the PC with all controllers plugged in. A fresh start resolves more problems than anything else on this list.
 
-## 📄 License
+## 💡 Tips for a Smooth Session
 
-Repository documentation and original repository materials are provided under the MIT License where applicable. Third-party game names and trademarks belong to their respective owners.
+- Label your controllers with a small sticker so each player knows which one is theirs.
+- Keep cables tidy and within reach — a loose cable mid-game is the most common cause of a sudden disconnect.
+- Test your full setup once before friends arrive, including the Remote Play invite.
+- Keep controller batteries charged; low batteries cause phantom button presses and dropouts.
+- Write down which controller is Player 1 and Player 2 in your group so nobody has to re-check.
 
-## GitHub Topics
+## ❓ Frequently Asked Questions
 
-`chocolate-parade`, `coop`, `controller`, `gamepad`, `remote-play`, `local-coop`, `multiplayer`, `windows-gaming`, `pc-gaming`, `troubleshooting`
+**Do I need to install anything extra?** No special tools are required. Everything described here uses features already built into Windows and the game itself.
 
-## 🔑 SEO Keywords
+**Can I mix controller types?** Yes. One player can use an Xbox pad while another uses a PlayStation pad, as long as Windows recognizes both.
 
-`chocolate parade co-op and controller setup`, `chocolate parade fix`, `chocolate parade pc fix`, `chocolate parade troubleshooting`, `chocolate parade windows fix`, `chocolate parade guide`, `chocolate parade setup`, `chocolate parade utility`, `chocolate parade tool`, `chocolate parade download`, `chocolate parade controller not working`, `chocolate parade controller setup`, `chocolate parade gamepad fix`, `chocolate parade input fix`, `chocolate parade coop not working`, `chocolate parade reconnect`, `chocolate parade connection fix`, `chocolate parade multiplayer fix`, `chocolate parade latest fix`, `chocolate parade launch help`, `chocolate parade settings guide`
+**How many players are supported?** Local co-op typically supports up to four players, depending on how many controllers your PC can recognize at once.
+
+**Does Remote Play work with local co-op at the same time?** In most cases yes — local players use physical controllers while remote players join through the streaming session.
+
+**What if my friend does not own the game?** Some platforms allow guests to join a hosted session. Check the invite options in your platform's overlay.
+
+## 📝 Keywords
+
+Keywords: chocolate-parade, controller, coop, gamepad, local-coop, multiplayer, pc-gaming, remote-play, troubleshooting, windows-gaming
