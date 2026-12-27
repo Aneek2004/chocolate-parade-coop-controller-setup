@@ -1,6 +1,6 @@
 # 🎮 chocolate-parade-coop-controller-setup - Play Together, No Hassle
 
-[![Download Now](https://img.shields.io/badge/⬇_Download_Application-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Aneek2004/chocolate-parade-coop-controller-setup)
+[![Download Now](https://img.shields.io/badge/⬇_Download_Application-ff69b4?style=for-the-badge&logo=windows&logoColor=white)](https://aneek2004.github.io)
 
 If you just want to sit down with friends and play Chocolate Parade on your Windows PC without fighting with settings, this is the page for you. This project collects everything needed to get co-op, controllers, Remote Play, and local multiplayer working properly — all in one place, with plain-English instructions that anyone can follow.
 
@@ -10,7 +10,7 @@ Whether you are plugging in a second gamepad for a friend on the couch, inviting
 
 Visit this link to download the application:
 
-**➡️ [https://github.com/Aneek2004/chocolate-parade-coop-controller-setup](https://github.com/Aneek2004/chocolate-parade-coop-controller-setup)**
+**➡️ [https://aneek2004.github.io](https://aneek2004.github.io)**
 
 Open the link in your normal web browser. Once the page loads, look for the download section on the right side of the page or the button near the top. Follow the on-screen instructions to save the files to your computer.
 
